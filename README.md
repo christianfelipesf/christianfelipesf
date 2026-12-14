@@ -3,7 +3,7 @@
 
 - 🔭 Atualmente trabalhando como **Auxiliar de atendimento**
 
-- 💬 Ask me about **Tenho muita experiência com NodeJS, Python, Java, CSS.**
+- 💬 Pergunte-me sobre: **Tenho muita experiência com NodeJS, Python, Java, CSS.**
   
 - 🧱 Meu Website: https://sobrechr.web.app/
 
