@@ -1,4 +1,4 @@
-<h1 align="center">Ou 👋, Meu nome é Christian Felipe</h1>
+<h1 align="center">Oi 👋, Meu nome é Christian Felipe</h1>
 <h3 align="center">Trabalho atualmente com atendimento em Santa Rita (MA),</h3>
 
 - 🔭 Atualmente trabalhando como **Auxiliar de atendimento**
