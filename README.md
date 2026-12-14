@@ -1,7 +1,7 @@
 <h1 align="center">Ou 👋, Meu nome é Christian Felipe</h1>
 <h3 align="center">Trabalho atualmente com atendimento da Maxx Em Santa Rita (MA),</h3>
 
-- 🔭 I’m currently working on **Auxiliar de atendimento**
+- 🔭 Atualmente trabalhando como **Auxiliar de atendimento**
 
 - 💬 Ask me about **Tenho muita experiência com NodeJS, Python, Java, CSS.**
   
